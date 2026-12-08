@@ -1,0 +1,33 @@
+﻿jenis_baris,no,nama_game,kategori,peringkat_playstation,peringkat_xbox,peringkat_pc,indikator,nilai,keterangan
+data,1,Grand Theft Auto V,Action-adventure / open world,1,1,10,,,
+data,2,Roblox,Platform game / user-generated,3,3,-,,,
+data,3,Marvel Rivals,Hero shooter,14,11,10,,,
+data,4,EA SPORTS FC 27,Sports / football,7,-,7,,,
+data,5,Tom Clancy's Rainbow Six Siege,Tactical shooter,11,8,8,,,
+data,6,Call of Duty,First-person shooter,4,5,6,,,
+data,7,Cyberpunk 2077,Action RPG,9,-,3,,,
+data,8,Apex Legends,Battle royale / hero shooter,13,14,2,,,
+data,9,Red Dead Redemption 2,Action-adventure / open world,16,13,5,,,
+data,10,Counter-Strike 2,Tactical first-person shooter,-,-,1,,,
+ringkasan,,,,,,,Jumlah data awal,10,Jumlah baris dari CSV sumber.
+ringkasan,,,,,,,Jumlah duplikat dihapus,0,Duplikasi berdasarkan nama game.
+ringkasan,,,,,,,Jumlah data ditolak,0,Data yang tidak lolos validasi.
+ringkasan,,,,,,,Jumlah data akhir,10,Jumlah game setelah pembersihan.
+ringkasan,,,,,,,Game dengan peringkat PlayStation,9,Jumlah game yang memiliki peringkat pada PlayStation.
+ringkasan,,,,,,,Peringkat terbaik PlayStation,1,Peringkat terkecil adalah posisi tertinggi.
+ringkasan,,,,,,,Rata-rata peringkat PlayStation,8.67,Dihitung dari game yang memiliki peringkat.
+ringkasan,,,,,,,Game dengan peringkat Xbox,7,Jumlah game yang memiliki peringkat pada Xbox.
+ringkasan,,,,,,,Peringkat terbaik Xbox,1,Peringkat terkecil adalah posisi tertinggi.
+ringkasan,,,,,,,Rata-rata peringkat Xbox,7.86,Dihitung dari game yang memiliki peringkat.
+ringkasan,,,,,,,Game dengan peringkat PC,9,Jumlah game yang memiliki peringkat pada PC.
+ringkasan,,,,,,,Peringkat terbaik PC,1,Peringkat terkecil adalah posisi tertinggi.
+ringkasan,,,,,,,Rata-rata peringkat PC,5.78,Dihitung dari game yang memiliki peringkat.
+ringkasan,,,,,,,Jumlah game kategori Action RPG,1,Jumlah game dalam kategori pada dataset.
+ringkasan,,,,,,,Jumlah game kategori Action-adventure / open world,2,Jumlah game dalam kategori pada dataset.
+ringkasan,,,,,,,Jumlah game kategori Battle royale / hero shooter,1,Jumlah game dalam kategori pada dataset.
+ringkasan,,,,,,,Jumlah game kategori First-person shooter,1,Jumlah game dalam kategori pada dataset.
+ringkasan,,,,,,,Jumlah game kategori Hero shooter,1,Jumlah game dalam kategori pada dataset.
+ringkasan,,,,,,,Jumlah game kategori Platform game / user-generated,1,Jumlah game dalam kategori pada dataset.
+ringkasan,,,,,,,Jumlah game kategori Sports / football,1,Jumlah game dalam kategori pada dataset.
+ringkasan,,,,,,,Jumlah game kategori Tactical first-person shooter,1,Jumlah game dalam kategori pada dataset.
+ringkasan,,,,,,,Jumlah game kategori Tactical shooter,1,Jumlah game dalam kategori pada dataset.
